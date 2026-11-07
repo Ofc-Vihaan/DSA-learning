@@ -1,0 +1,18 @@
+completed - 
+1. bitwize opp.
+2. array and string questions
+3. basic maths questions
+4. baisc vecotr theory and easy questions
+5. intro to STL
+6. binary search and its all question varients
+7. product of array except self
+8. x^n question leetcode
+9. greedy algorithm
+10. max water problem
+11. book allocation google interview probelm
+12. basic type of sorting- selection, insertion, bubble
+13. maths of DSA(seive of erathosens, euclid's algorithm , modulo arithmatics)
+14. 2d array and its problems
+15. hashing problems
+16. working of unordered sets
+17. intro to recursions and backtrecking
