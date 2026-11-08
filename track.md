@@ -16,3 +16,5 @@ completed -
 15. hashing problems
 16. working of unordered sets
 17. intro to recursions and backtrecking
+18. solved subset I and subsets II problems 
+19. solved permutation problems
