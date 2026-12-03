@@ -18,3 +18,5 @@ completed -
 17. intro to recursions and backtrecking
 18. solved subset I and subsets II problems 
 19. solved permutation problems
+20. tower of hanoi problem solved
+21. non attacking knight problem solved
