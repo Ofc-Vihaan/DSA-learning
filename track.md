@@ -20,3 +20,6 @@ completed -
 19. solved permutation problems
 20. tower of hanoi problem solved
 21. non attacking knight problem solved
+### Fixed and variable windows 
+22.Maximum Average Subarray I — LC 643
+23. Longest Substring Without Repeating Characters — LC 3
