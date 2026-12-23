@@ -20,7 +20,12 @@ completed -
 19. solved permutation problems
 20. tower of hanoi problem solved
 21. non attacking knight problem solved
-### Fixed and variable windows 
 22.Maximum Average Subarray I — LC 643
 23. Longest Substring Without Repeating Characters — LC 3
-Minimum Size Subarray Sum — LC 209
+24. Minimum Size Subarray Sum — LC 209
+25. Two Sum II — LC 167
+26. Remove Duplicates from Sorted Array — LC 26
+27. 3Sum — LC 15 (revision: explain sorting + duplicate skipping + pointer movement)
+28. Maximum Average Subarray I — LC 643
+29. Longest Substring Without Repeating Characters — LC 3
+30. Minimum Size Subarray Sum — LC 209
