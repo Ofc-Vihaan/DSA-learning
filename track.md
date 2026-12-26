@@ -29,3 +29,4 @@ completed -
 28. Maximum Average Subarray I — LC 643
 29. Longest Substring Without Repeating Characters — LC 3
 30. Minimum Size Subarray Sum — LC 209
+31. Implement a singly linked list: traversal, insertion, deletion
