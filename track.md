@@ -30,3 +30,7 @@ completed -
 29. Longest Substring Without Repeating Characters — LC 3
 30. Minimum Size Subarray Sum — LC 209
 31. Implement a singly linked list: traversal, insertion, deletion
+32. Running Sum of 1D Array — LC 1480
+33. Range Sum Query – Immutable — LC 303
+34. Find Pivot Index — LC 724
+35. Fruit Into Baskets — LC 90
